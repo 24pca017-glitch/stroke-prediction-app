@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Stroke Prediction</title>
+    <style>
+        body {
+            font-family: Arial;
+            background: linear-gradient(to right, #4facfe, #00f2fe);
+            text-align: center;
+        }
+
+        .container {
+            background: white;
+            padding: 30px;
+            margin: 100px auto;
+            width: 400px;
+            border-radius: 10px;
+            box-shadow: 0px 0px 10px gray;
+        }
+
+        input {
+            display: block;
+            width: 90%;
+            margin: 10px auto;
+            padding: 10px;
+        }
+
+        button {
+            padding: 10px 20px;
+            background: #4CAF50;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #45a049;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h2>Enter Patient Details</h2>
+    
+    <form action="/predict" method="post">
+
+<input name="f1" placeholder="Chest Pain (0/1)" required>
+<input name="f2" placeholder="Shortness of Breath (0/1)" required>
+<input name="f3" placeholder="Irregular Heartbeat (0/1)" required>
+<input name="f4" placeholder="Fatigue & Weakness (0/1)" required>
+<input name="f5" placeholder="Dizziness (0/1)" required>
+<input name="f6" placeholder="Swelling (0/1)" required>
+<input name="f7" placeholder="Neck/Jaw Pain (0/1)" required>
+<input name="f8" placeholder="Sweating (0/1)" required>
+<input name="f9" placeholder="Cough (0/1)" required>
+<input name="f10" placeholder="Vomiting (0/1)" required>
+<input name="f11" placeholder="BP (0/1)" required>
+<input name="f12" placeholder="Chest Discomfort (0/1)" required>
+<input name="f13" placeholder="Cold Hands (0/1)" required>
+<input name="f14" placeholder="Snoring (0/1)" required>
+<input name="f15" placeholder="Anxiety (0/1)" required>
+<input name="f16" placeholder="Age" required>
+
+<button type="submit">Predict</button>
+
+</form>
+</div>
+
+</body>
+</html>
