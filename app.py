@@ -5,7 +5,7 @@ from tensorflow.keras.models import load_model
 
 app = Flask(__name__)
 
-model = load_model("best_model.keras", compile=False)
+model = load_model("ann_model_new.keras", compile=False)
 
 with open("scaler.pkl", "rb") as f:
     scaler = pickle.load(f)
